@@ -21,7 +21,7 @@ I am interested in exploratory data analysis, statistical simulation, machine le
 - **Statistics & Data Analysis:** `R`, `Python`, `SQL`
 - **Communication & Reports:** `R Markdown`, `Quarto`, `Power BI`
 
-## Contact
+### Contact
 
-- **LinkedIn:**
-- **Email:**
+- **LinkedIn:** [linkedin.com/in/pedrokanaan](https://linkedin.com)
+- **Email:** [seu.email@exemplo.com](mailto:seu.email@exemplo.com)
