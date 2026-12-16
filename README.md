@@ -24,4 +24,4 @@ I am interested in exploratory data analysis, statistical simulation, machine le
 ### Contact
 
 - **LinkedIn:** [linkedin.com/in/pedrokanaan](https://linkedin.com)
-- **Email:** [seu.email@exemplo.com](mailto:seu.email@exemplo.com)
+- **Email:** [pedrokanaan.stats@gmail.com](mailto:pedrokanaan.stats@gmail.com)
