@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Pedro! 👋
 
-<!--
-**pedrokanaan-stats/pedrokanaan-stats** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About me
 
-Here are some ideas to get you started:
+Undergraduate **Statistics** student at the **Universidade de Brasília (UnB)**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am interested in exploratory data analysis, statistical simulation, machine learning, and the optimization of algorithms for data science.
+
+## Areas of interest
+
+- Data Analysis
+- Business Intelligence
+- Data Science
+- Machine Learning
+- Computational Statistics & Data Structures
+- Econometrics
+- Statistics Applied to Social Sciences
+
+## Tools
+
+- **Statistics & Data Analysis:** `R`, `Python`, `SQL`
+- **Communication & Reports:** `R Markdown`, `Quarto`, `Power BI`
+
+## Contact
+
+- **LinkedIn:**
+- **Email:**
